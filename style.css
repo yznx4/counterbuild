@@ -66,8 +66,8 @@ h1 {
 .download:hover { color: #1b1404; background: #e4b95c; }
 .actions small { color: var(--muted); font-size: 14px; }
 
-.shot { justify-self: end; width: 100%; max-width: 380px; }
-.shot img { border-radius: 14px; box-shadow: 0 0 0 1px var(--line), 0 40px 80px -30px #000; }
+.shot { justify-self: end; width: 100%; max-width: 380px; margin: 0; }
+.shot img { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 0 0 1px var(--line), 0 40px 80px -30px #000; }
 /* The hero shows the top of the window: champion, next buy, start, the build path. */
 .hero .shot img { max-height: 600px; width: 100%; object-fit: cover; object-position: top; }
 .shot figcaption { margin-top: 12px; font-size: 14px; color: var(--muted); }
