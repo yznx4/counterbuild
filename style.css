@@ -115,3 +115,8 @@ footer p { max-width: 80ch; }
   .top nav { margin-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+kbd {
+  display: inline-block; padding: 1px 7px; border: 1px solid var(--line); border-bottom-width: 2px;
+  border-radius: 6px; background: var(--slate); font: 600 .85em var(--body); color: var(--text);
+}

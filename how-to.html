@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to use Counterbuild</title>
+  <meta name="description" content="How to use Counterbuild: the build window, the shop item set, the rune page, ARAM Mayhem augments, settings and updates.">
+  <link rel="icon" href="img/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="./"><img src="img/icon.png" alt="">Counterbuild</a>
+    <nav aria-label="Site">
+      <a href="./#features">What it shows</a>
+      <a href="how-to.html" aria-current="page">How to use</a>
+      <a href="./#install">Install</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main class="wrap legal">
+    <div class="prose">
+      <h1>How to use Counterbuild</h1>
+      <p>Counterbuild needs no setup: open League of Legends and it follows along. This page explains what you see and the few settings there are.</p>
+
+      <h2>Before your first game</h2>
+      <ol class="steps">
+        <li>Install it from the <a href="./#install">download</a> and open it once. It waits in the tray icon next to the clock.</li>
+        <li>Set League to <b>Borderless</b> or <b>Windowed</b> (Settings, Video, Window Mode). The labels on augment cards can't be drawn over exclusive fullscreen.</li>
+        <li>Counterbuild adds one rune page of its own, named <b>Counterbuild: your champion</b>, and reuses it every game. If all your rune pages are in use, rename one so its name starts with <b>Counterbuild</b>, and that page becomes Counterbuild's. Your other pages are never touched.</li>
+      </ol>
+
+      <h2>In champion select</h2>
+      <p>Hover or pick your champion and the window fills in. Counterbuild also adds an item set called <b>Counterbuild: your champion</b> to the shop and updates it as the enemy picks come in. When you lock in, it puts its rune page into your client.</p>
+
+      <h3>Reading the window</h3>
+      <ul class="plain">
+        <li><b>The enemy team and its threats.</b> Labels such as Lots of healing or Mostly magic damage are what the build answers.</li>
+        <li><b>Solid data, Fair data or Early data</b> says how many recent games are behind the build. With Early data, treat it as a starting point.</li>
+        <li><b>Next buy</b>: the next item to work towards, or the part of it you can afford right now.</li>
+        <li><b>Start</b>: your starting items.</li>
+        <li><b>Full build in order</b>: all six slots, boots included. Under each item are its win rate, the number of games and how often players buy it, then other good choices for that slot.</li>
+        <li>Items marked <b>Vs this team</b> were swapped in for this enemy team; the line under them says why, for example "Anti-heal vs Soraka, Vladimir". If an item should be rushed, it also says which cheap part to buy early.</li>
+        <li><b>Runes</b>: the rune page it puts into your client.</li>
+      </ul>
+
+      <h2>In game</h2>
+      <p>Counterbuild follows your gold and items. Items you finish are marked <b>Bought</b> and the rest of the build adjusts; if you buy something else, it's marked <b>Bought (off plan)</b> and the plan works around it. When all six slots are full, it only suggests finishing a part you already hold.</p>
+      <p>In the shop, open the <b>Item sets</b> tab and choose <b>Counterbuild: your champion</b> to buy straight from the build.</p>
+      <p>With the overlay on, a small next-buy label shows over the game when you're dead or have enough gold for your next item.</p>
+
+      <h2>ARAM Mayhem augments and anvils</h2>
+      <p>When you're offered augments or anvil shards, Counterbuild reads the card names from your screen and shows a small label above each card: its order for your champion and a one-line reason, such as "Your ability power also gives ability haste". You always make the choice.</p>
+      <p>No overlay? In the window, search for the augments you were offered and tap them: they are ranked right away. Tap <b>Took it</b> on the one you pick, so later offers account for it.</p>
+      <p>Augments are ordered by how well they fit your champion, your build and the enemy team. Counterbuild never shows augment win rates.</p>
+
+      <h2>Settings</h2>
+      <p>Open them with the gear at the top of the window. The first three are also in the tray icon's menu (right-click it).</p>
+      <ul class="plain">
+        <li><b>Overlay in game</b>: labels on augment and anvil cards, and the next-buy label.</li>
+        <li><b>Build in the shop</b>: the Counterbuild item set in the in-game shop.</li>
+        <li><b>Runes in the client</b>: the Counterbuild rune page when you lock in.</li>
+        <li><b>Keep window on top</b>: the window stays above other windows. The pin at the top does the same.</li>
+        <li><b>Start with Windows</b>: waits in the tray at sign-in and wakes up when League starts.</li>
+      </ul>
+      <p>Closing the window keeps Counterbuild in the tray, ready for the next game. To quit, right-click the tray icon and choose Quit Counterbuild.</p>
+
+      <h2>Updates</h2>
+      <p>New patch data downloads on its own every few hours, so builds follow the current patch without you doing anything. When a new version of the app is out, a bar at the top of the window says so: click <b>Update now</b> when it suits you, and Counterbuild restarts on the new version.</p>
+
+      <h2>Something looks wrong?</h2>
+      <ul class="plain">
+        <li><b>No labels on augment cards:</b> check that League is in Borderless or Windowed mode and that Overlay in game is on.</li>
+        <li><b>No item set in the shop:</b> check that Build in the shop is on, then close and reopen the shop.</li>
+        <li><b>"All your rune pages are in use":</b> delete a page, or rename one so its name starts with Counterbuild.</li>
+        <li><b>A suggestion that makes no sense:</b> press <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>S</kbd> while it's on screen, also in game. That saves a snapshot to Documents\Counterbuild (a screenshot, what the app suggested, and the game state, without player names). Attach the folder to a <a href="https://github.com/yznx4/counterbuild/issues">bug report</a>.</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav aria-label="Legal">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of service</a>
+        <a href="https://github.com/yznx4/counterbuild/issues">Contact and bug reports</a>
+      </nav>
+      <p>Counterbuild isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+    </div>
+  </footer>
+</body>
+</html>
