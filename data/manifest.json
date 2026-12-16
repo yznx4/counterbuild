@@ -1,0 +1,19 @@
+{
+  "version": 1797444214,
+  "schema": 1,
+  "patch": "16.24.1",
+  "files": [
+    {
+      "name": "data.json",
+      "url": "data.json.gz",
+      "sha256": "b353be29bce88a229d7dd791fa534cda5633500b304878f32dab1fc002fbf5ac",
+      "size": 127733
+    },
+    {
+      "name": "stats.json",
+      "url": "stats.json.gz",
+      "sha256": "f08d65b3c621b3638659b4c8294e40c6d0168099e1a406cf6eca804b9c813b4f",
+      "size": 1445398
+    }
+  ]
+}
